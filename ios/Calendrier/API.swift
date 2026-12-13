@@ -14,7 +14,7 @@ enum APIError: LocalizedError {
 /// Native client for the Rust backend. The base URL is user-editable
 /// (@AppStorage "serverURL"), defaulting to the Heroku deployment.
 struct API {
-    static let defaultBase = "https://calendrier-89594ce603e6.herokuapp.com"
+    static let defaultBase = "https://calendrier-kbea.onrender.com"
 
     static var base: String {
         UserDefaults.standard.string(forKey: "serverURL") ?? defaultBase
